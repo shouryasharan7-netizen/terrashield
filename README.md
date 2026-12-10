@@ -2,6 +2,8 @@
 
 **Live Demo:** [terrashield-five.vercel.app](https://terrashield-five.vercel.app) · **Architecture:** [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) · **Attribution:** [docs/ATTRIBUTION.md](docs/ATTRIBUTION.md)
 
+![TerraShield Live Preview](docs/preview.png)
+
 TerraShield is a production-grade environmental protection command platform that monitors live active wildfires (NASA FIRMS satellite feed), tracks atmospheric air quality hazards (OpenAQ / Open-Meteo), forecasts 7-day predictive wildfire risks using an ensemble Random Forest model with 90% confidence intervals, protects communities via automated geofenced alerts, and calculates safe evacuation routes with 10km fire avoidance buffers.
 
 ---
